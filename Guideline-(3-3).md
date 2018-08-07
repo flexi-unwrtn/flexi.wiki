@@ -1,2 +1,10 @@
 Here are "How to.." steps; Capture IMDb pages
 
+* login to [imdb.flexi.ai](https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/)
+* login to [sh.flexi.ai](https://console.cloud.google.com/)
+* start shell session
+* upload flexi.csv (desktop) to (shell)
+* run$ python flexi.py
+* run$ flexi.sh
+* editor session
+
