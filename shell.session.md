@@ -1,4 +1,4 @@
-GCP SHELL session (1/2) {Ctrl+F} Open Find/Replace command
+GCP SHELL session {Ctrl+F} Open Find/Replace command
 
 * {FIND} _href="/_ {REPLACE} _href="https://www.imdb.com/_ {ALL}
 * {DELETE} text between {**!-- begin TOP_AD --**} ...........{**!-- End TOP_AD --**}
