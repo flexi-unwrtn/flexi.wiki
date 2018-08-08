@@ -6,4 +6,4 @@ Here are "How to.." steps; Capture IMDb pages
 * upload flexi.csv (desktop) to (shell)
 * run$ python flexi.py
 * run$ flexi.sh
-* [editor session](https://github.com/flexi-unwrtn/flexi/wiki/shell.session)
+* [editor session](https://github.com/flexi-unwrtn/flexi/wiki/shell.session-(1-4))
