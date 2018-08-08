@@ -7,4 +7,3 @@ Here are "How to.." steps; Capture IMDb pages
 * run$ python flexi.py
 * run$ flexi.sh
 * [editor session](https://github.com/flexi-unwrtn/flexi/wiki/shell.session)
-* 
