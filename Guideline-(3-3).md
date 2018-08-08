@@ -6,5 +6,5 @@ Here are "How to.." steps; Capture IMDb pages
 * upload flexi.csv (desktop) to (shell)
 * run$ python flexi.py
 * run$ flexi.sh
-* [editor session](https://github.com/flexi-unwrtn/flexi/wiki/shell.session-(1-4)) www.imdb.com
-* [editor session](https://github.com/flexi-unwrtn/flexi/wiki/shell.session-(2-4)) m.imdb.com
+* [editor session](https://github.com/flexi-unwrtn/flexi/wiki/shell.session-(1-4)) [desktop.imdb.com](https://www.imdb.com)
+* [editor session](https://github.com/flexi-unwrtn/flexi/wiki/shell.session-(2-4)) [mobile.imdb.com](https://m.imdb.com)
