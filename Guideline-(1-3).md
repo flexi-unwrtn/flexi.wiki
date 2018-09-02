@@ -14,9 +14,9 @@ Here are "How to.." steps; Capture IMDb list
 * use search pane  to fine series (eg. "Get Smart")
 * click on  {Season 1}
 * click on first episode link
-* hover mouse over {+} tab
-* move mouse over newly created list and tap it. ( this is the first entry in your newly created list)
-* tap on “next” and repeat procedure.
+1. * hover mouse over {**+**} tab
+2. * move mouse over newly created list and tap it. ( this is the first entry in your newly created list)
+* tap on “next” and repeat procedure [1,2].
 * Tap on “next” etc. until all episodes have been added to the list.
 * Go back to [Your Lists](https://www.imdb.com/user/ur86411665/lists?ref_=nv_usr_lst_3) (M.Turk)
 * click on the newly created list
