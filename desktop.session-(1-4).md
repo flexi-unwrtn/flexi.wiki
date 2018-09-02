@@ -5,4 +5,4 @@ desktop.session Capture flexi.csv from lists.imdb.com (M.Turk)
 * click on the 3 vertical dots to the right of the list name
 * select {Export}
 * click on {Save}
-* rename {title.csv} as flexi.csv
+* rename {'title of list'.csv} as flexi.csv
