@@ -1,17 +1,9 @@
-GCP SHELL session {Ctrl+F} Open Find/Replace command
+$ sudo apt-get install davix
+upload flexi.csv (desktop) to (console: shell)
+capture [imdb.page(s)](https://github.com/flexi-unwrtn/flexi/blob/master/unwrtn_flexi_curl.py) (desktop) to folder {imdb}
+capture [imdb.page(s)](https://github.com/flexi-unwrtn/flexi/blob/master/unwrtn_flexi_curl_mobile.py) (mobile) to folder {m}
+capture [page.insert](https://github.com/flexi-unwrtn/flexi/blob/master/unwrtn_vim_c.py) copy to folder {imdb + m}
+capture [vim.script(flexi.html)](https://github.com/flexi-unwrtn/flexi/blob/master/unwrtn_flexi_vim.py) (desktop) to folder {imdb}
+capture [vim.script(flexi.html)](https://github.com/flexi-unwrtn/flexi/blob/master/unwrtn_flexi_vim_mobile.py) (mobile) to folder {m}
 
-* {FIND} _href="/_ {REPLACE} _href="https://www.imdb.com/_ {ALL}
-* {DELETE} text between {**!-- begin TOP_AD --**} ...........{**!-- End TOP_AD --**}
-* 
-* {FIND} **Previous** {REMOVE} https://www.imdb.com
-* href=" **https://www.imdb.com** /title/tt5776870?ref_=tt_ep_pr"
-* class="bp_item np_prev" > <div class="bp_content"
-* div class="bp_description"><div class="bp_heading">
-* **Previous**
-* 
-* {FIND} **Next** {REMOVE} https://www.imdb.com
-* href=" **https://www.imdb.com** /title/tt7550700?ref_=tt_ep_nx"
-* class="bp_item np_next" div class="bp_content" 
-* div class="bp_description" div class="bp_heading">
-* **Next**
 
